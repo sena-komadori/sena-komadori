@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="72" viewBox="0 0 720 72" role="img" aria-labelledby="title desc">
+  <title id="title">꽃과 잎으로 만든 구분 장식</title>
+  <desc id="desc">더스티 로즈 꽃과 세이지 잎 사이로 가느다란 금빛 선이 이어진 장식</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 36H285M435 36H665" stroke="#C9A86A" stroke-width="1.5" opacity=".72"/>
+    <path d="M286 36c23-2 37-14 49-29M434 36c-23-2-37-14-49-29" stroke="#7D9B88" stroke-width="2"/>
+    <path d="M309 25c-13 0-20-7-22-17 12-1 21 4 22 17ZM411 25c13 0 20-7 22-17-12-1-21 4-22 17Z" fill="#A7BBAA" stroke="#7D9B88" stroke-width="1.2"/>
+    <path d="M325 15c-8-4-11-11-9-18 9 2 13 7 9 18ZM395 15c8-4 11-11 9-18-9 2-13 7-9 18Z" fill="#DCE5DC" stroke="#7D9B88" stroke-width="1.2"/>
+    <path d="M360 55c-3-17-2-27 0-39" stroke="#7D9B88" stroke-width="2"/>
+    <path d="M359 38c-11-1-18-7-20-17 11-1 19 5 20 17ZM361 31c11-1 18-7 20-17-11-1-19 5-20 17Z" fill="#A7BBAA" stroke="#7D9B88" stroke-width="1.2"/>
+  </g>
+  <g transform="translate(360 13)">
+    <ellipse rx="12" ry="20" transform="rotate(0) translate(0 -9)" fill="#D7A0A8"/>
+    <ellipse rx="12" ry="20" transform="rotate(72) translate(0 -9)" fill="#C98591"/>
+    <ellipse rx="12" ry="20" transform="rotate(144) translate(0 -9)" fill="#D7A0A8"/>
+    <ellipse rx="12" ry="20" transform="rotate(216) translate(0 -9)" fill="#C98591"/>
+    <ellipse rx="12" ry="20" transform="rotate(288) translate(0 -9)" fill="#D7A0A8"/>
+    <circle r="7" fill="#D3AF6F"/>
+    <circle r="3" fill="#8B6B43"/>
+  </g>
+</svg>
